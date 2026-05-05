@@ -1,0 +1,9 @@
+{
+  "name": "ag-workspace",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/portal",
+    "build": "npm run build --workspace=apps/portal"
+  }
+}

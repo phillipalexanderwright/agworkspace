@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# Next.js
+apps/portal/.next/
+apps/portal/out/
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
